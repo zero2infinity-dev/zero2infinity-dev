@@ -2,7 +2,7 @@
 
 I build working web apps, automation tools and narrated demo videos, and you get the source code.
 
-I have a BSc in Electrical Engineering and 26 years as a professional software engineer, much of it on databases for finance. These days I build with AI tools such as Claude and Cursor, which makes the work faster. I still decide the design and check the result.
+I have a BSc in Electrical Engineering and have been a professional software engineer since January 2000, much of it on databases for finance. These days I build with AI tools such as Claude and Cursor, which makes the work faster. I still decide the design and check the result.
 
 ## What I can do for you
 
